@@ -1,0 +1,47 @@
+<Window x:Class="BigView.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About BigView" 
+        Height="250" Width="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="20,20,20,20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" 
+                  Text="BigView" 
+                  FontSize="24" 
+                  FontWeight="Bold" 
+                  HorizontalAlignment="Center"
+                  Margin="0,0,0,10"
+                  Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+
+        <TextBlock Grid.Row="1" 
+                  Text="BIG Archive Viewer" 
+                  FontSize="14" 
+                  HorizontalAlignment="Center"
+                  Margin="0,0,0,20"
+                  Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+
+        <TextBlock x:Name="VersionTextBlock" 
+                  Grid.Row="2" 
+                  TextWrapping="Wrap" 
+                  HorizontalAlignment="Center"
+                  Margin="0,0,0,20"
+                  Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+
+        <Button Grid.Row="3" 
+               Content="OK" 
+               Width="76" 
+               Height="30" 
+               HorizontalAlignment="Center"
+               Margin="0,6,0,4"
+               Click="OkButton_Click"/>
+    </Grid>
+</Window>

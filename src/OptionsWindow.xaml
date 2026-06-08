@@ -1,0 +1,143 @@
+<Window x:Class="BigView.OptionsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Options" 
+        Height="330" Width="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Theme option -->
+        <Grid Grid.Row="0" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Column="0" 
+                      Text="Theme:" 
+                      VerticalAlignment="Center"
+                      Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+            
+            <ComboBox x:Name="ThemeComboBox" 
+                     Grid.Column="1"
+                     SelectedIndex="0"
+                     SelectionChanged="ThemeComboBox_SelectionChanged">
+                <ComboBoxItem Content="Light"/>
+                <ComboBoxItem Content="Dark"/>
+                <ComboBoxItem Content="System"/>
+            </ComboBox>
+        </Grid>
+
+        <!-- Default view option -->
+        <Grid Grid.Row="1" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Column="0" 
+                      Text="Default view:" 
+                      VerticalAlignment="Center"
+                      Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+            
+            <ComboBox x:Name="DefaultViewComboBox" 
+                     Grid.Column="1"
+                     SelectedIndex="0"
+                     SelectionChanged="DefaultViewComboBox_SelectionChanged">
+                <ComboBoxItem Content="Preview"/>
+                <ComboBoxItem Content="Hex"/>
+            </ComboBox>
+        </Grid>
+
+        <!-- Font option -->
+        <Grid Grid.Row="2" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Column="0" 
+                      Text="Font:" 
+                      VerticalAlignment="Center"
+                      Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+            
+            <ComboBox x:Name="FontComboBox" 
+                     Grid.Column="1"
+                     SelectionChanged="FontComboBox_SelectionChanged"/>
+        </Grid>
+
+        <!-- Font size option -->
+        <Grid Grid.Row="3" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Column="0" 
+                      Text="Font size:" 
+                      VerticalAlignment="Center"
+                      Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+            
+            <ComboBox x:Name="FontSizeComboBox" 
+                     Grid.Column="1"
+                     SelectionChanged="FontSizeComboBox_SelectionChanged">
+                <ComboBoxItem Content="8"/>
+                <ComboBoxItem Content="9"/>
+                <ComboBoxItem Content="10"/>
+                <ComboBoxItem Content="11"/>
+                <ComboBoxItem Content="12"/>
+                <ComboBoxItem Content="14"/>
+                <ComboBoxItem Content="16"/>
+                <ComboBoxItem Content="18"/>
+                <ComboBoxItem Content="20"/>
+                <ComboBoxItem Content="24"/>
+            </ComboBox>
+        </Grid>
+
+        <!-- Archive tree option -->
+        <Grid Grid.Row="4" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Column="0" 
+                      Text="Archive tree:" 
+                      VerticalAlignment="Center"
+                      Foreground="{DynamicResource MahApps.Brushes.ThemeForeground}"/>
+            
+            <ComboBox x:Name="ExpandTreeComboBox" 
+                     Grid.Column="1"
+                     SelectedIndex="0"
+                     SelectionChanged="ExpandTreeComboBox_SelectionChanged">
+                <ComboBoxItem Content="Expand all folders"/>
+                <ComboBoxItem Content="Leave folders collapsed"/>
+            </ComboBox>
+        </Grid>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="6" 
+                   Orientation="Horizontal" 
+                   HorizontalAlignment="Right">
+            <Button Content="OK" 
+                   Width="75" 
+                   Height="28"
+                   Margin="0,0,10,0"
+                   Click="OkButton_Click"/>
+            <Button Content="Cancel" 
+                   Width="75" 
+                   Height="28"
+                   Click="CancelButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
